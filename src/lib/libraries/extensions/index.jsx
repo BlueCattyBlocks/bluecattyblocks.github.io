@@ -150,6 +150,36 @@ const IsLiveTests = urlParams.has('livetests');
 
 const menuItems = [
     {
+        name: 'Meme Extension',
+        extensionId: 'https://banana-mod.github.io/MemeExtension/MemeExtension.js',
+        iconURL: 'https://banana-mod.github.io/MemeExtension/memeextension.svg',
+        collaborator: 'Banana-mod',
+        tags: ['bananamod'],
+        description: 'Get fresh baked memes.',
+        featured: true
+    },
+    {
+        name: 'Italian Brainrot Extension',
+        extensionId: 'https://banana-mod.github.io/Italian-Brainrot-Extension/italianbrainrot.js',
+        iconURL: 'https://banana-mod.github.io/Italian-Brainrot-Extension/itbr.svg',
+        collaborator: 'Banana-mod',
+        tags: ['bananamod'],
+        description: 'Let the italian brainrot enter!',
+        featured: true
+    },
+
+    
+    {
+        name: 'PYDatabase',
+        extensionId: 'https://banana-mod.github.io/pydatabase/pydatabase.js',
+        iconURL: 'https://banana-mod.github.io/pydatabase/PYDatabase.svg',
+        collaborator: 'Banana-mod',
+        tags: ['banana-mod'],
+        description: 'Free file uploads',
+        featured: true
+    },
+    
+    {
         name: (
             <FormattedMessage
                 defaultMessage="Music"
@@ -171,16 +201,13 @@ const menuItems = [
         ),
         featured: true
     },
-
-
-
     {
         name: '3D',
         extensionId: 'jg3d',
         iconURL: jg3dExtensionIcon,
-        tags: ['penguinmod'],
-        customInsetColor: '#B200FF',
         insetIconURL: jg3dInsetExtensionIcon,
+        customInsetColor: '#B200FF',
+        tags: ['penguinmod'],
         description: 'Use the magic of 3D to spice up your project.',
         collaborator: 'PenguinMod',
         featured: true
@@ -205,7 +232,7 @@ const menuItems = [
     },
     {
         name: 'Lazy Collisions',
-        extensionId: 'https://snail-ide.js.org/Lazy-Collisions.js',
+        extensionId: 'https://editor.snail-ide.com/Lazy-Collisions.js',
         iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Lazy-Collisions.svg',
         collaborator: 'SharkPool',
         tags: ['penguinmod'],
@@ -232,7 +259,7 @@ const menuItems = [
     },
     {
         name: 'VideoSharing',
-        extensionId: 'https://snail-ide.js.org/VideoSharing.js',
+        extensionId: 'https://editor.snail-ide.com/VideoSharing.js',
         iconURL: VideoSharing,
         tags: ['penguinmod'],
         description: 'Share your screen and camera.',
@@ -241,8 +268,8 @@ const menuItems = [
     },
     {
         name: 'Prompts',
-        extensionId: 'https://snail-ide.js.org/Prompts.js',
-        iconURL: 'https://snail-ide.js.org/Prompts.png',
+        extensionId: 'https://editor.snail-ide.com/Prompts.js',
+        iconURL: 'https://editor.snail-ide.com/Prompts.png',
         collaborator: 'LoganCreatez',
         tags: ['penguinmod', 'ai'],
         description: 'Good prompts for PenguinGPT',
@@ -250,8 +277,8 @@ const menuItems = [
     },
     {
         name: 'SnailShare API',
-        extensionId: 'https://snail-ide.js.org/api.js',
-        iconURL: 'https://snail-ide.js.org/snailideapiext.png',
+        extensionId: 'https://editor.snail-ide.com/api.js',
+        iconURL: 'https://editor.snail-ide.com/snailideapiext.png',
         snailExt: true,
         collaborator: 'BA4X',
         tags: ['penguinmod'],
@@ -345,9 +372,9 @@ const menuItems = [
     },
     {
         name: 'Random Utils',
-        extensionId: 'https://snail-ide.js.org/random_utils.js',
+        extensionId: 'https://editor.snail-ide.com/random_utils.js',
         snailExt: true,
-        iconURL: 'https://snail-ide.js.org/random.png',
+        iconURL: 'https://editor.snail-ide.com/random.png',
         tags: ['penguinmod'],
         description: "Random utilites that you may or may not use.",
         featured: true
@@ -362,7 +389,7 @@ const menuItems = [
     },
     {
         name: 'Save Data',
-        extensionId: 'https://snail-ide.js.org/save.js',
+        extensionId: 'https://editor.snail-ide.com/save.js',
         collaborator: 'Mr_rudy',
         iconURL: snailSaveIcon,
         tags: ['penguinmod'],
@@ -371,9 +398,9 @@ const menuItems = [
     },
     {
         name: 'Grayscale',
-        extensionId: 'https://snail-ide.js.org/grayscale.js',
+        extensionId: 'https://editor.snail-ide.com/grayscale.js',
         collaborator: 'Mr_rudy',
-        iconURL: 'https://snail-ide.js.org/grayscale.svg',
+        iconURL: 'https://editor.snail-ide.com/grayscale.svg',
         tags: ['penguinmod'],
         description: "Toggle a dramatic grayscale effect on your project. ",
         featured: true
@@ -390,7 +417,7 @@ const menuItems = [
     },
     {
         name: 'Randomly Blocks',
-        extensionId: 'https://snail-ide.js.org/randomlyBlocks.js',
+        extensionId: 'https://editor.snail-ide.com/randomlyBlocks.js',
         collaborator: 'mariocraft987',
         iconURL: randomlyBlocksIcon,
         tags: ['other_mods'],
@@ -531,7 +558,7 @@ const menuItems = [
     },
     {
         name: 'Cloud Storage',
-        extensionId: 'https://snail-ide.js.org/cloudstorage.js',
+        extensionId: 'https://editor.snail-ide.com/cloudstorage.js',
         collaborator: 'pooiod7',
         iconURL: cloudstorageIconURL,
         tags: ['penguinmod'],
@@ -540,7 +567,7 @@ const menuItems = [
     },
     {
         name: 'SuperStorage',
-        extensionId: 'https://snail-ide.js.org/SuperStorage.js',
+        extensionId: 'https://editor.snail-ide.com/SuperStorage.js',
         iconURL: SuperStorage,
         tags: ['penguinmod'],
         description: 'Store and retrieve data locally on device or remotely on a server.',
@@ -1078,8 +1105,8 @@ const menuItems = [
     },
     {
         name: 'Time Utils',
-        extensionId: 'https://snail-ide.js.org/Time_Utilities.js',
-        iconURL: 'https://snail-ide.js.org/time.svg',
+        extensionId: 'https://editor.snail-ide.com/Time_Utilities.js',
+        iconURL: 'https://editor.snail-ide.com/time.svg',
         collaborator: 'GingerNinjaStickdudeWorld',
         tags: ['penguinmod'],
         description: "Simple blocks to handle time.",
@@ -1138,6 +1165,29 @@ const menuItems = [
         tags: ['penguinmod'],
         featured: true
     },
+    {
+        name: (
+            <FormattedMessage
+                defaultMessage="Banana-mod Extension Gallery"
+                description="idk"
+                id="bm.extensionGallery.name"
+            />
+        ),
+        href: 'https://banana-mod.github.io/extension-galery/',
+        extensionId: 'special_banana_mod',
+        iconURL: "https://banana-mod.github.io/extension-galery/logo.svg",
+        description: (
+            <FormattedMessage
+                // eslint-disable-next-line max-len
+                defaultMessage="idk"
+                description="idk"
+                id="bm.extensionGallery.description"
+            />
+        ),
+        tags: ['banana-mod'],
+        featured: true
+    },
+
 
     // https://extensions.turbowarp.org/shreder95ua/resolution.js
     {
@@ -1186,7 +1236,7 @@ const menuItems = [
     {
         name: 'ISS',
         snailExt: true,
-        extensionId: 'https://snail-ide.js.org/iss.js',
+        extensionId: 'https://editor.snail-ide.com/iss.js',
         iconURL: issIcon,
         tags: ['penguinmod'],
         description: 'Get the latitude and longitude of the International Space Station',
@@ -1194,7 +1244,7 @@ const menuItems = [
     },
     {
         name: 'Browser & OS Information',
-        extensionId: 'https://snail-ide.js.org/browserandosinfo.js',
+        extensionId: 'https://editor.snail-ide.com/browserandosinfo.js',
         iconURL: browserAndOSInfoIcon,
         tags: ['penguinmod'],
         collaborator: 'redspacecat',
@@ -1203,7 +1253,7 @@ const menuItems = [
     },
     {
         name: 'URL Information',
-        extensionId: 'https://snail-ide.js.org/urlinfo.js',
+        extensionId: 'https://editor.snail-ide.com/urlinfo.js',
         iconURL: URLInfoIcon,
         tags: ['penguinmod'],
         collaborator: 'redspacecat',
@@ -1413,7 +1463,7 @@ if (IsLocal || IsLiveTests) {
     const extras = [
         {
             name: 'CloudLink Ω',
-            extensionId: 'https://snail-ide.js.org/clomega.js',
+            extensionId: 'https://editor.snail-ide.com/clomega.js',
             tags: ['penguinmod', 'turbowarp'],
             iconURL: clomegaIcon,
             description: 'Register and login to accounts via Cloud Link 5 (WIP Extension!!!)',
@@ -1423,7 +1473,7 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'CloudLink 5',
-            extensionId: 'https://snail-ide.js.org/cl5.js',
+            extensionId: 'https://editor.snail-ide.com/cl5.js',
             tags: ['penguinmod', 'turbowarp'],
             insetIconURL: cloudlinkIcon,
             iconURL: clfiveIcon,
@@ -1509,7 +1559,7 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'Snail Extras',
-            extensionId: 'https://snail-ide.js.org/snail_extras.js', // update reference once file names are updated
+            extensionId: 'https://editor.snail-ide.com/snail_extras.js', // update reference once file names are updated
             tags: ['penguinmod'],
             iconURL: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-RWnel-yFH8B7obNf21l-F1DpJ7eCVd2oq2SeHm89Xw&s',
             insetIconURL: turbowarpIcon,
@@ -1543,7 +1593,7 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'Wacky Joke Blocks',
-            extensionId: 'https://snail-ide.js.org/joke.js',
+            extensionId: 'https://editor.snail-ide.com/joke.js',
             collaborator: 'Mr_rudy/nmsderp',
             iconURL: 'https://c8.alamy.com/comp/RB1P6W/young-handsome-business-man-laughing-of-you-pointing-to-the-camera-with-finger-hand-over-chest-shame-expression-RB1P6W.jpg',
             tags: ['penguinmod'],
@@ -1561,9 +1611,9 @@ if (IsLocal || IsLiveTests) {
         },
         {
             name: 'p5.js',
-            extensionId: 'https://snail-ide.js.org/p5.js',
+            extensionId: 'https://editor.snail-ide.com/p5.js',
             collaborator: 'Mr_rudy/nmsderp',
-            iconURL: 'https://snail-ide.js.org/p5js.png',
+            iconURL: 'https://editor.snail-ide.com/p5js.png',
             tags: ['penguinmod'],
             description: 'A more powerful alternative to the Pen extension.',
             featured: true,
@@ -1598,12 +1648,12 @@ if (IsLocal || IsLiveTests) {
             description: 'Encode strings as numbers for cloud variables',
             featured: true
         },
-        
+
     {
         name: 'Discord Auth',
-        extensionId: 'https://snail-ide.js.org/discord.js',
+        extensionId: 'https://editor.snail-ide.com/discord.js',
         snailExt: true,
-        iconURL: 'https://snail-ide.js.org/discord-png.png',
+        iconURL: 'https://editor.snail-ide.com/discord-png.png',
         tags: ['penguinmod'],
         description: "Get data from a Discord user!",
         featured: true
