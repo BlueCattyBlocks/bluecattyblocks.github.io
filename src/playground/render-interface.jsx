@@ -118,7 +118,7 @@ const Footer = () => (
             <div className={styles.footerText}>
                 <FormattedMessage
                     // eslint-disable-next-line max-len
-                    defaultMessage="PenguinMod, Snail IDE, and TurboWarp are not affiliated with Scratch, the Scratch Team, or the Scratch Foundation."
+                    defaultMessage="BlueCatty, PenguinMod, Snail IDE, and TurboWarp are not affiliated with Scratch, the Scratch Team, or the Scratch Foundation."
                     description="Disclaimer that PenguinMod, Snail IDE, and TurboWarp are not connected to Scratch"
                     id="tw.footer.disclaimer"
                 />
@@ -139,7 +139,7 @@ const Footer = () => (
                             id="tw.footer.donate"
                         />
                     </a>
-                    <a href="https://penguinmod.site/donate">
+                    <a href="https://penguinmod.com/donate">
                         <FormattedMessage
                             defaultMessage="Donate to PenguinMod Developer"
                             description="Donation link in footer"
@@ -148,7 +148,7 @@ const Footer = () => (
                     </a>
                 </div>
                 <div className={styles.footerSection}>
-                    <a href="https://studio.penguinmod.site/PenguinMod-Packager">
+                    <a href="https://studio.penguinmod.com/PenguinMod-Packager">
                         {/* Do not translate */}
                         {'PenguinMod Packager'}
                     </a>
@@ -186,7 +186,7 @@ const Footer = () => (
                             id="tw.feedback"
                         />
                     </a>
-                    <a href="https://github.com/Snail-IDE/">
+                    <a href="https://github.com/BlueCattyBlocks/">
                         <FormattedMessage
                             defaultMessage="Source Code"
                             description="Link to source code"
@@ -200,14 +200,14 @@ const Footer = () => (
                             id="tw.privacy"
                         />
                     </a>
-                    <a href="https://snail-ide.js.org/examples/">
+                    <a href="https:/bluecattyblocks.github.io/examples/">
                         <FormattedMessage
                             defaultMessage="Example Projects"
                             description="Link to example projects"
                             id="tw.examples"
                         />
                     </a>
-                    <a href="https://snail-ide.js.org/editor.html?livetests">
+                    <a href="https://bluecattyblocks.github.io/editor.html?livetests">
                         <FormattedMessage
                             defaultMessage="Live Tests"
                             description="Opens the livetests page"
@@ -216,19 +216,19 @@ const Footer = () => (
                     </a>
                     <a href="https://scratch.mit.edu/studios/33532977/">
                         <FormattedMessage
-                            defaultMessage="Scratch Studio"
+                            defaultMessage="Snail IDE Scratch Studio"
                             description="Link to scratch studio"
                             id="tw.snail-studio"
                         />
                     </a>
                     <a href="https://scratch.mit.edu/discuss/topic/689165/">
                         <FormattedMessage
-                            defaultMessage="Scratch Forum Topic"
+                            defaultMessage="Snail IDE Scratch Forum Topic"
                             description="Link to the Scratch forum topic for Snail IDE"
                             id="si.scratch-forum-topic"
                         />
                     </a>
-                    <a href="https://snailshare.vercel.app">
+                    <a href="/home">
                         <FormattedMessage
                             defaultMessage="Homepage"
                             description="Link to homepage"
@@ -262,7 +262,7 @@ class Interface extends React.Component {
     }
     handleUpdateProjectTitle(title, isDefault) {
         if (isDefault || !title) {
-            document.title = `Snail IDE - ${this.props.intl.formatMessage(messages.defaultTitle)}`;
+            document.title = `BlueCatty - ${this.props.intl.formatMessage(messages.defaultTitle)}`;
         } else {
             document.title = `${title} - Snail IDE`;
         }
